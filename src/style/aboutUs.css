@@ -1,0 +1,67 @@
+.myBG2 {
+    height: 120vh;
+    position: relative;
+    background: url("../assets/img/search and about/nyepi-day-celebration-indonesia.jpg");
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+}
+
+/* Pseudo-element for gradient blur effect */
+.myBG2::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 50%, rgba(0, 0, 0, 0.3) 70%, rgba(0, 0, 0, 0.7) 85%, rgba(0, 0, 0, 1) 100%);
+    pointer-events: none;
+}
+
+.myBG2-blur {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    height: 50%;
+    background: inherit;
+    background-size: cover;
+    background-position: top;
+    filter: blur(10px);
+    transform: translateY(-50%);
+    z-index: 1;
+}
+
+.AboutAsAtas{
+    height: 400px;
+    display: flex;
+    justify-content: end;
+    align-items: end;
+
+}
+
+  
+.AboutAsTengah {
+    background-size: auto;
+    background-color: black;
+    background-image: url('../assets/img/search and about/Visi Misi.png');
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    padding-top: 410px;
+    padding-bottom: 240px;
+    padding-right: 450px;
+    background-size: 100%;
+}
+.AboutAsTengahBawah {
+    height: 103vh;
+    background-image: url('../assets/img/search and about/Goal.png');
+    background-size: 100%;
+}
+
+.footer {
+    height: 70vh;
+    background-image: url('../assets/img/landing page/Footer.png');
+    background-size: 100%;
+}
